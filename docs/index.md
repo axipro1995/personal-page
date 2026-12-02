@@ -2,6 +2,12 @@
 title: Weekly Sales Report
 ---
 
+# 2026/12/03
+
+[Weekly Technology Updates](./reports/20261203/weekly-tech-update-report.md)
+
+---
+
 # 2026/12/02
 
 [Weekly IT Security Update](./reports/20261202/weekly-secure-update-report.md)
